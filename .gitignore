@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.duckdb
+data/
+output/
+src/explore*.py
+src/check*.py
